@@ -1,10 +1,10 @@
 # Mohit Naik
 
-Full stack software engineer working on data-heavy products, backend systems, and production-facing software.
+Full stack software engineer building backend systems, data-heavy products, and AI features that run in production.
 
-I build websites, apps, backend services, and database-backed features, with attention to what happens after code is shipped.
+Currently a Software Engineer at AvanSaber. I build backend services and web features, ship and support production releases, and develop AI products such as retrieval-augmented generation (RAG) systems and AI agents built on large language model APIs.
 
-Currently working as a Software Engineer at AvanSaber, where I build and maintain backend services, web features, and the data flows behind them. My work covers writing production code, working with databases and APIs, and supporting releases and troubleshooting after deployment.
+I also build applied AI projects, from code generation agents to deep learning models for medical imaging.
 
 I recently worked on Web3Health at the University of Georgia SensorWeb Lab, a platform for consented wearable and survey data collection across iOS, Android, and web.
 
@@ -18,7 +18,7 @@ I recently worked on Web3Health at the University of Georgia SensorWeb Lab, a pl
 - Backend services, databases, exports, authentication, and access control
 - Health data collection using Apple HealthKit and Android Health Connect
 - Production monitoring, deployment support, logs, and troubleshooting
-- Applied AI and ML systems where outputs need to be useful and checked
+- LLM applications, including RAG pipelines and AI agents
 
 ---
 
